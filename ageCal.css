@@ -43,7 +43,7 @@ input{
    border-color: blue;
 }
 
-/*title and label section*/
+/*title, p and label section*/
 h1{
     font-weight: bold;
     cursor: pointer;
@@ -52,4 +52,9 @@ h1{
 label{
     font-size: 20px;
     font-weight: bold;
+}
+
+p{
+   font-size: 20px;
+   font-weight: bold; 
 }
