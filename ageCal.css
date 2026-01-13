@@ -27,7 +27,8 @@ button{
   width: 120px;
   height: 30px;
   border-radius: 6px;
-  border-style: none; 
+  border-style: none;
+  font-weight: bold; 
 }
 
 button:hover{
@@ -41,6 +42,9 @@ input{
    width: 200px;
    border-radius: 6px;
    border-color: blue;
+   font-size: 18px;
+   font-weight: bold;
+   font-family: monospace;
 }
 
 /*title, p and label section*/
@@ -50,11 +54,11 @@ h1{
 }
 
 label{
-    font-size: 20px;
+    font-size: 22px;
     font-weight: bold;
 }
 
 p{
-   font-size: 20px;
+   font-size: 22px;
    font-weight: bold; 
 }

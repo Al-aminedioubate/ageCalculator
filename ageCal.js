@@ -15,7 +15,7 @@ function calculateAge() {
 		if (age > 1) {
 			ageRes.textContent = `Your age is ${age} years old`;
 		} else {
-			ageRes.textContent = `Your age is ${age} year old`;
+			ageRes.innerHTML = `Your age is ${age} year old`;
 		}
 	}
 }
