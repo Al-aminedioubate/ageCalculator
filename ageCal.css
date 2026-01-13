@@ -24,17 +24,13 @@ body{
 /*Button style section*/
 button{
   color: white;
-  background-color: blue;
   width: 120px;
   height: 30px;
   border-radius: 6px;
   border-style: none;
-  font-weight: bold; 
-}
-
-button:hover{
-    cursor: pointer;
-    background-color: green;
+  font-weight: bold;
+  background: linear-gradient(to right bottom, rgb(38, 33, 125), rgb(4, 173, 235));
+  cursor: pointer;
 }
 
 /*Input section*/
