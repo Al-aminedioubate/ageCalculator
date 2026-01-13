@@ -18,6 +18,7 @@ body{
     gap: 10px;
     box-shadow: 0 4px 10px rgba(0, 0, 0.3);
     border-radius: 20px;
+    background: linear-gradient(to right bottom, rgb(106, 104, 220), rgb(38, 161, 206));
 }
 
 /*Button style section*/
