@@ -38,10 +38,11 @@ input{
    height: 30px;
    width: 200px;
    border-radius: 6px;
-   border-color: blue;
    font-size: 18px;
    font-weight: bold;
    font-family: monospace;
+   box-shadow: 0 4px 12px rgba(0, 0, 0.3);
+   border-style: none;
 }
 
 /*title, p and label section*/
