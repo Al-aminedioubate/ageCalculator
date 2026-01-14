@@ -35,14 +35,15 @@ button{
 
 /*Input section*/
 input{
-   height: 30px;
-   width: 200px;
+   height: 35px;
+   width: 210px;
    border-radius: 6px;
    font-size: 18px;
    font-weight: bold;
    font-family: monospace;
    box-shadow: 0 4px 12px rgba(0, 0, 0.3);
    border-style: none;
+   background-color:  whitesmoke;
 }
 
 /*title, p and label section*/
