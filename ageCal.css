@@ -30,7 +30,11 @@ button{
   border-style: none;
   font-weight: bold;
   background: linear-gradient(to right bottom, rgb(38, 33, 125), rgb(4, 173, 235));
+}
+
+button:hover{
   cursor: pointer;
+  transform: scale(1.1);
 }
 
 /*Input section*/
