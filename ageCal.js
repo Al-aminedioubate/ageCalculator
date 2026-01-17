@@ -7,6 +7,7 @@ let ageRes = document.getElementById("ageResult");
 //Fonction permettant de calculer age
 function calculateAge() {
 	let biDateValue = biDate.value;
+
 	if (biDateValue === "") {
 		alert("Please enter your birth date");
 	} else {
@@ -19,7 +20,8 @@ function calculateAge() {
 		}
 	}
 }
-`https://api.spoonacular.com/recipes/random?number=10&apiKey=275d58779ccf4e22af03e792e8819fff`;
+
+//La fonction permettant de recuperer l'age
 function getAge(birthday) {
 	const currentDate = new Date();
 	const birthdayDate = new Date(birthday);
@@ -27,7 +29,7 @@ function getAge(birthday) {
 	let age = currentDate.getFullYear() - birthdayDate.getFullYear();
 	const month = currentDate.getMonth() - birthdayDate.getMonth();
 
-	//Verifions que le mois est different de zero
+	//Verifions que le mois est different de zero et que la date du jour est inferieur a la date de naissance
 	if (month < 0 || (month === 0 && currentDate.getDate() < birthdayDate.getDate())) {
 		age--;
 	}
