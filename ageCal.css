@@ -24,8 +24,9 @@ body{
 /*Button style section*/
 button{
   color: white;
-  width: 120px;
-  height: 30px;
+  width: 140px;
+  height: 40px;
+  margin-top: 20px;
   border-radius: 6px;
   border-style: none;
   font-weight: bold;
@@ -39,6 +40,9 @@ button:hover{
 
 /*Input section*/
 input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
    height: 35px;
    width: 210px;
    border-radius: 6px;
@@ -48,6 +52,7 @@ input{
    box-shadow: 0 4px 12px rgba(0, 0, 0.3);
    border-style: none;
    background-color:  whitesmoke;
+   margin-top: 20px;
 }
 
 /*title, p and label section*/
@@ -64,5 +69,6 @@ label{
 p{
    font-size: 22px;
    font-weight: bold;
-   cursor: pointer; 
+   cursor: pointer;
+   margin-bottom: 30px; 
 }
